@@ -1,0 +1,13 @@
+langchain
+langchain-openai
+langchain-community
+langchain-cohere
+langchain-text-splitters
+langgraph
+numpy
+torch
+sentence-transformers  # BERT 비교 실험용
+cohere                 # Cohere 비교 실험용
+rank_bm25              # 기본 검색용
+python-dotenv
+datasets

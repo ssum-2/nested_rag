@@ -1,0 +1,22 @@
+[project]
+name = "nested-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cohere>=5.20.1",
+    "datasets>=4.5.0",
+    "langchain>=1.2.6",
+    "langchain-cohere>=0.5.0",
+    "langchain-community>=0.4.1",
+    "langchain-openai>=1.1.7",
+    "langchain-text-splitters>=1.1.0",
+    "langgraph>=1.0.6",
+    "matplotlib>=3.10.8",
+    "numpy>=2.4.1",
+    "python-dotenv>=1.2.1",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.2.0",
+    "torch>=2.9.1",
+]
