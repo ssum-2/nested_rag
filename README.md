@@ -26,6 +26,24 @@ We benchmarked Hybrid CMS against industry standards (Cohere, BGE) on the **Hotp
 > * The Hybrid model demonstrated a response speed (**12.5ms**) that is **49.4x faster** than the commercial Cohere Rerank API (617.6ms).
 > * It achieved a performance improvement of **5.11% in MRR** compared to standard Native Vector Search without relying on external APIs or heavy Cross-Encoders.
 
+
+** 26.01.30 ) Added results evaluated with real data **
+* We performed evaluations on a synthetically generated dataset using LLM.
+* Evaluation Method:
+  1. Randomly extract documents from the qdrant collection.
+  2. Instruct LLM to generate data that is as similar to the actual query as possible, excluding key keywords from the extracted documents.
+  3. Perform evaluation on the generated dataset.
+  4. Measure accuracy by marking the correct document in the top_k list of documents after reranking.
+
+|Model      | Accuracy   | Latency|
+| :--- | :--- | :--- |
+|nativeRAG  | 38.00%     | 441.0 ms|
+|hybrid     | 45.00%     | 437.4 ms|
+|bge        | 49.00%     | 605.9 ms|
+|cohere     | 47.00%     | 969.4 ms|
+
+
+
 ---
 
 ## 2. Demo Execution (Proof of Concept)
